@@ -58,7 +58,7 @@
     "@changesets/get-github-info": "~0.6.0",
     "@changesets/types": "~6.0.0",
     "@cypress/mount-utils": "^4.1.0",
-    "@nx/angular": "20.8.4",
+    "@nx/angular": "24.1.1",
     "@nx/devkit": "20.8.4",
     "@nx/eslint": "20.4.0",
     "@nx/eslint-plugin": "20.4.0",
@@ -66,7 +66,7 @@
     "@nx/js": "20.8.4",
     "@nx/playwright": "20.8.4",
     "@nx/plugin": "20.8.4",
-    "@nx/react": "20.8.4",
+    "@nx/react": "24.1.1",
     "@nx/rollup": "20.8.4",
     "@nx/vite": "20.8.4",
     "@nx/web": "20.8.4",
@@ -149,7 +149,7 @@
   "overrides": {
     "handlebars": "^4.7.9",
     "koa": "^2.16.4",
-    "ws": "^8.21.0",
+    "ws": "^8.23.1",
     "vitest": "~3.2.6",
     "rollup-plugin-typescript2": {
       "@rollup/pluginutils": {
